@@ -1,8 +1,9 @@
 
+Note: This FAQ is currently applicable only to the git version of the project.
+
 ## 1.0 ussd-gui stores its configuration file where?
 
-   The configuration file is typically stored at ```~/.config/ussd-gui/ussd-gui.conf``` but it
-   may be some place else as the location is determined by Qt.
+   The configuration file is at ```~/.config/ussd-gui/ussd-gui.conf```.
 
 ## 1.1 How does a fully populated config file look like?
 
