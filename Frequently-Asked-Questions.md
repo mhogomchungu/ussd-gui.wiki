@@ -19,12 +19,12 @@ Note: This FAQ is currently applicable only to the git version of the project.
    entered.
 
    The "no_history" line is NOT managed by the application and a user must manually create it and add
-   "\n" separated entries of the beginning of ussd codes they do not want to be logged in the "history"
+   "\n" separated entries for ussd codes they do not want to be logged in the "history"
    entry.
 
    The "gsm7Encoded" entry is managed by the application and there is no point in knowing why it is there.
 
-   The "timeout" entry is NOT managed by the application and the user can use to set how many seconds
+   The "timeout" entry is NOT managed by the application and the user can use it to set how many seconds
    the application should wait for a ussd response. This option may be useful for some devices since they
    may take toooooo long to respond if at all.
 
